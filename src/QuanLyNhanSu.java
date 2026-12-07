@@ -11,4 +11,22 @@ public class QuanLyNhanSu {
         hoa.hienThiThongTin();
         hung.hienThiThongTin();
 
-        System.out
+        System.out.println("--- 2. Cong viec rieng ---");
+        System.out.println(son.giangDay());
+        System.out.println(khoa.giangDay() + ", vuot " + khoa.tinhGioVuotDinhMuc() + " gio");
+        System.out.println(hoa.xuLyHoSo());
+        System.out.println(hung.baoTri());
+
+        System.out.println("--- 3. Tang luong (viet mot lan o NhanVien) ---");
+        System.out.println("Tang 5% cho Son : " + son.tangLuong(5));
+        System.out.println("Tang 90% cho Khoa: " + khoa.tangLuong(90));
+        son.hienThiThongTin();
+        khoa.hienThiThongTin();
+
+        System.out.println("--- 4. Chuoi ke thua ---");
+        System.out.println(son.getClass().getSimpleName() + " -> "
+                + son.getClass().getSuperclass().getSimpleName() + " -> "
+                + son.getClass().getSuperclass().getSuperclass().getSimpleName());
+    }
+}
+
